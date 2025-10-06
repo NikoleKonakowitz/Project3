@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>D&D - Project 3</title>
+        <link rel="Stylesheet" href="formstyle.css">
+        <link rel="icon" href="images/DnD-Emblem.png">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+    </head>
+    <body>
+         <h1>Example D&D Sheet</h1>
+            <p>This is an example D&D sheet. There is usually way more that goes into a character sheet, but this is some of the basic things that a player fills in before a D&D session begins.</p>
+        <div class="desktopNav">
+                <a class="topNav" href="index.html">| Home |</a>
+                <a class="topNav" href="history.html">| History of D&D |</a>
+                <a class="topNav" href="recent.html">| D&D in Recent Years |</a>
+                <a class="topNav" href="sheet.html">| Character Sheet |</a>
+            </div>
+            <div class="bodyDiv">
+            <form action="sheetsubmit.html">
+                <div>
+                    <label for="PlayerName">Player Name</label>
+                    <input name="PlayerName" type="text">
+                </div>
+                <br>
+                <div>
+                    <label for="CharacterName">Character Name</label>
+                    <input name="CharacterName" type="text">
+                </div>
+                <br>
+                <div>
+                    <label for="CharacterRace">Character's Race</label>
+                    <input name="CharacterRace" type="radio">Elf
+                    <input name="CharacterRace" type="radio">Dwarf
+                    <input name="CharacterRace" type="radio">Human
+                    <input name="CharacterRace" type="radio">Gnome
+                    <input name="CharacterRace" type="radio">Halfling
+                    <input name="CharacterRace" type="radio">Half-Elf
+                    <input name="CharacterRace" type="radio">Half-Orc
+                    <input name="CharacterRace" type="radio">Tiefling
+                    <input name="CharacterRace" type="radio">Dragonborn
+                </div>
+                <br>
+                <div>
+                    <label for="CharacterAge">Character's Age</label>
+                    <input name="CharacterAge" type="range">
+                </div>
+                <br>
+                <div>
+                    <label for="CharacterHeight">Character's Height</label>
+                    <input name="CharacterHeight" type="text">
+                </div>
+                <br>
+                <div>
+                    <label for="CharacterWeight">Character's Weight</label>
+                    <input name="CharacterWeight" type="text">
+                </div>
+                <br>
+                <div>
+                    <label for="CharacterSkinColor">Color of Character's Skin</label>
+                    <input name="CharacterSkinColor" type="color">
+                </div>
+                <br>
+                <div>
+                    <label for="CharacterEyeColor">Color of Character's Eyes</label>
+                    <input name="CharacterEyeColor" type="color">
+                </div>
+                <br>
+                <div>
+                    <label for="CharacterHairColor">Color of Character's Hair</label>
+                    <input name="CharacterHairColor" type="color">
+                </div>
+                <br>
+                <div>
+                    <label for="CharacterSkills">Character's Skills</label>
+                    <input name="CharacterSkills" type="checkbox">Acrobatics
+                    <input name="CharacterSkills" type="checkbox">Athletics
+                    <input name="CharacterSkills" type="checkbox">History
+                    <input name="CharacterSkills" type="checkbox">Insight
+                    <input name="CharacterSkills" type="checkbox">Medicine
+                    <input name="CharacterSkills" type="checkbox">Nature
+                    <input name="CharacterSkills" type="checkbox">Perception
+                    <input name="CharacterSkills" type="checkbox">Performance
+                    <input name="CharacterSkills" type="checkbox">Survival
+                </div>
+                <br>
+                <input id="submission"type="submit" value="submit">
+                <br>
+                <input id="reset"type="reset" value="reset">
+            </form>
+    </body>
+
+</html>

@@ -1,0 +1,65 @@
+html{
+    background-image: url(images/geometric-pattern-wallpaper-backgrounds-textures-f8ffb9-1024.jpg);
+    font-family: Lucida Sans;
+    width:95vw;
+}
+.desktopNav{
+        display: block;
+        background-color: red;
+        font-size: 30px;
+        word-spacing: 10px;
+        width: 85%;
+        margin: auto;
+    }
+    .topNav{
+        text-decoration: none;
+        color: black;
+    }
+    .topNav:hover{
+        background-color: white;
+    }
+div{
+    font-size: x-large;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+form{
+    background-color: beige;
+    width: 80%;
+    display: block;
+    margin: auto;
+    padding: 5%;
+    opacity: 0.9;
+    box-shadow: 10px 10px 20px red;
+}
+h1,h2{
+    text-align: center;
+    text-decoration: underline;
+    background-color: beige;
+    opacity: 0.9;
+    width: 90%;
+    display: block;
+    margin:auto;
+    box-shadow: 10px 10px 20px red;
+    color: red;
+}
+label{
+    font-weight: bold;
+    color: red;
+}
+#submission{
+    font-size: x-large;
+    display: block;
+    margin: auto;
+    text-align: center;
+}
+#reset{
+    font-size: x-large;
+    display: block;
+    margin: auto;
+    text-align: center;
+}
+p{
+    text-align: center;
+}
